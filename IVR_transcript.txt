@@ -1,0 +1,63 @@
+IVR Transcript with Sample Responses
+
+[Greeting & Disclaimer]
+IVR: Thank you for calling the National Health Authority’s Adverse Drug Reaction Reporting Helpline.
+Your call may be recorded for quality and safety purposes.
+If this is a medical emergency, please hang up and contact your nearest hospital or dial 108.
+
+IVR:
+To report a side effect or reaction to a medicine, press 1.
+To inquire about a previous report, press 2.
+To speak with a medical officer, press 0.
+
+Caller: [Presses 1]
+
+Step 1 – Patient’s Name
+
+IVR: Please say or spell the patient’s full name.
+
+Caller: The patient’s name is Aarav Sharma.
+
+IVR: Thank you.
+
+Step 2 – Reporter’s Name
+
+IVR: Please tell us your name. If you are the patient, you can say “Self.”
+
+Caller: My name is Neha Sharma. I’m Aarav’s mother.
+
+IVR: Thank you.
+
+Step 3 – Medicine Name
+
+IVR: Please state the name of the medicine that caused the reaction. You may also include the brand name or describe the packaging if you’re unsure.
+
+Caller: It’s Amoxicillin, brand name Mox 250 syrup.
+
+IVR: Got it, Amoxicillin (Mox 250 syrup).
+
+Step 4 – Adverse Effect Description
+
+IVR: Please describe the side effect or reaction you experienced. You may include when it started and how severe it was.
+
+Caller: After taking the medicine for two days, my son developed a red rash on his arms and face, and mild swelling on his lips. We stopped the medicine and went to a doctor.
+
+IVR: Thank you. You reported rash and swelling after taking Amoxicillin.
+
+Step 5 – Confirmation
+
+IVR:
+To confirm, you reported that Aarav Sharma experienced rash and swelling on the lips and arms after taking Amoxicillin (Mox 250 syrup).
+Is this correct? Please say “Yes” or “No.”
+
+Caller: Yes.
+
+IVR: Thank you. Your report has been recorded successfully.
+
+Step 6 – Closing and Acknowledgment
+
+IVR:
+Your report ID is ADR-2025-11843.
+A safety officer may contact you for additional information if required.
+Thank you for helping improve medicine safety.
+Have a healthy day. Goodbye.
